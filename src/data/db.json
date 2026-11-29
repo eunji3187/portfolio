@@ -1,0 +1,104 @@
+{
+  "profile": {
+    "name": "김은지",
+    "initials": "EJ",
+    "school": "가천대학교",
+    "department": "스마트시티학과",
+    "year": "3학년",
+    "email": "eunji9460332@gachon.ac.kr",
+    "image": null,
+    "headline": "웹으로 데이터를 읽기 쉽게 만드는 개발자",
+    "summary": "React로 사용하기 쉬운 화면을 만들고, 도시 데이터를 일상에 어떻게 활용할 수 있는지 공부하고 있습니다.",
+    "interests": ["프런트엔드 개발", "도시·교통 데이터"],
+    "homeSkills": ["react", "javascript", "html", "css", "java"],
+    "introduction": [
+      { "id": "motivation", "title": "개발을 공부하게 된 계기", "text": "스마트시티학과에서 공부하며 교통수단의 도착 시간을 예측할 때 어떤 데이터를 쓸 수 있는지 살펴봤습니다. 데이터를 바탕으로 알아낸 내용을 사람들이 직접 확인하고 활용할 수 있도록 웹 화면을 만드는 데 관심을 갖게 됐습니다." },
+      { "id": "interests", "title": "강점과 관심 분야", "text": "입력부터 결과까지 사용자가 거치는 흐름을 먼저 살펴봅니다. 성적 관리 화면에서는 입력값이 학생 목록과 합격 여부에 어떻게 반영되는지 정리하고, ReadyGo에서는 시간대와 목적이 바뀔 때 추천에 어떤 차이가 생기는지 확인했습니다." },
+      { "id": "learning", "title": "학습 경험", "text": "고급 웹프로그래밍 수업에서 React Router로 페이지를 연결하고, 상태에 따라 세부 화면이 바뀌는 포트폴리오를 만들었습니다. Java 실습에서는 일정 입력, 날씨 계산, 추천을 서로 다른 역할로 나눠 구현했습니다." },
+      { "id": "goals", "title": "앞으로의 개발 목표", "text": "도시·교통 데이터를 웹에서 읽기 쉬운 형태로 보여 주고 싶습니다. 입력 결과를 명확하게 알려 주고, 모바일에서도 주요 정보를 편하게 볼 수 있는 화면을 만드는 것이 목표입니다." }
+    ]
+  },
+  "skills": [
+    { "id": "react", "name": "React", "symbol": "⚛", "description": "함수형 컴포넌트와 Hooks" },
+    { "id": "javascript", "name": "JavaScript", "symbol": "JS", "description": "이벤트 처리와 배열 데이터 가공" },
+    { "id": "html", "name": "HTML", "symbol": "<>", "description": "문서 구조와 시맨틱 마크업" },
+    { "id": "css", "name": "CSS", "symbol": "#", "description": "Flexbox, Grid, 반응형 레이아웃" },
+    { "id": "java", "name": "Java", "symbol": "Jv", "description": "클래스 설계와 콘솔 입출력" },
+    { "id": "router", "name": "React Router", "symbol": "R", "description": "페이지와 경로 연결" },
+    { "id": "json", "name": "JSON", "symbol": "{}", "description": "콘텐츠 데이터 관리" },
+    { "id": "vite", "name": "Vite", "symbol": "V", "description": "개발 서버와 빌드" }
+  ],
+  "projectTypes": [
+    { "id": "web", "label": "웹 프런트엔드" },
+    { "id": "console", "label": "콘솔 프로그램" }
+  ],
+  "projects": [
+    {
+      "id": "developer-portfolio",
+      "title": "개발자 포트폴리오",
+      "type": "web",
+      "period": "2026년 2학기 · 9주차 실습부터 중간 제출까지",
+      "course": "고급 웹프로그래밍",
+      "summary": "학습 과정과 수업 프로젝트를 한곳에서 볼 수 있는 React 포트폴리오입니다.",
+      "skillIds": ["react", "router", "css", "json", "vite"],
+      "image": null,
+      "cover": "portfolio",
+      "features": ["상위 메뉴를 통한 다섯 페이지 이동", "프로필·활동·경력 내부의 탭 전환", "유형과 기술 스택으로 프로젝트 필터링", "프로젝트 상세 페이지와 모바일 레이아웃"],
+      "role": "9주차 실습의 라우팅 구조를 바탕으로 화면을 구성하고, 콘텐츠 데이터와 공통 컴포넌트를 정리했습니다.",
+      "learning": "페이지 이동은 Router에서, 탭과 필터는 해당 페이지에서 관리하면 상태의 역할이 분명해집니다. 같은 데이터를 카드와 상세 화면에 각각 전달하면 내용 수정도 한 곳에서 할 수 있습니다.",
+      "link": { "url": "/", "label": "포트폴리오 홈 보기", "kind": "internal" }
+    },
+    {
+      "id": "student-grades",
+      "title": "학생 성적 관리",
+      "type": "web",
+      "period": "고급 웹프로그래밍 과제 1",
+      "course": "고급 웹프로그래밍",
+      "summary": "이름과 점수를 입력하면 학생 목록을 갱신하고 합격 여부를 보여 주는 실습입니다.",
+      "skillIds": ["react", "javascript", "css"],
+      "image": null,
+      "cover": "grades",
+      "features": ["이름과 점수 입력 후 학생 추가", "점수에 따른 합격·불합격 표시", "학생 데이터를 목록으로 렌더링"],
+      "role": "학생 목록과 입력값을 상태로 관리하고, 점수 조건에 따라 결과를 표시하는 화면을 구현했습니다.",
+      "learning": "입력값을 상태와 연결하면 데이터가 바뀔 때 목록과 판정 결과를 같은 흐름에서 갱신할 수 있습니다.",
+      "link": null
+    },
+    {
+      "id": "readygo",
+      "title": "ReadyGo",
+      "type": "console",
+      "period": "Java 기말 프로젝트 · 10주차 구현 기록",
+      "course": "Java 기말 프로젝트",
+      "summary": "외출 목적과 가상 날씨를 분석해 복장과 준비물을 추천하는 콘솔 프로그램입니다.",
+      "skillIds": ["java"],
+      "image": null,
+      "cover": "terminal",
+      "features": ["외출·귀가 시간과 외출 목적 입력", "선택한 시간대의 기온과 강수 여부 분석", "일정과 날씨에 맞춘 추천 및 준비물 중복 제거"],
+      "role": "일정 검증, 날씨 분석, 준비물 추천을 클래스로 나누고 대표 입력 시나리오를 개발 문서에 정리했습니다.",
+      "learning": "시간 범위를 먼저 검증하고 계산과 추천을 분리하면 동일한 조건으로 결과를 확인하기 수월합니다.",
+      "link": null
+    }
+  ],
+  "activityCategories": [
+    { "id": "competition", "label": "공모전 및 해커톤", "empty": "등록된 공모전·해커톤 활동이 없습니다." },
+    { "id": "capstone", "label": "캡스톤 디자인", "empty": "등록된 캡스톤 디자인 활동이 없습니다." },
+    { "id": "community", "label": "교내 및 대외활동", "empty": "등록된 교내·대외활동이 없습니다." }
+  ],
+  "activities": [],
+  "careerCategories": [
+    { "id": "work", "label": "아르바이트 및 인턴", "empty": "등록된 아르바이트·인턴 경험이 없습니다." },
+    { "id": "service", "label": "봉사활동 및 교육·연수", "empty": "등록된 봉사활동·교육·연수 경험이 없습니다." },
+    { "id": "skills", "label": "자격증 및 기타 역량", "empty": "등록된 자격증·기타 역량이 없습니다." }
+  ],
+  "career": [
+    {
+      "id": "react-course",
+      "category": "skills",
+      "date": "2026",
+      "period": "2026년 2학기",
+      "title": "React 웹 개발",
+      "context": "고급 웹프로그래밍 9주차 실습",
+      "description": "React Router로 상위 페이지를 연결하고, 배열과 상태를 이용해 세부 탭과 콘텐츠를 전환하는 화면을 구현했습니다."
+    }
+  ]
+}

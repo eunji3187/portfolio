@@ -1,0 +1,79 @@
+@import './styles/layout.css';
+@import './styles/pages.css';
+@import './styles/visuals.css';
+
+:root {
+  font-family: 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', '맑은 고딕', Arial, sans-serif;
+  line-height: 1.65;
+  font-synthesis: none;
+  color: #1d1b33;
+  background: #faf9fd;
+  --background: #faf9fd;
+  --surface: #fff;
+  --ink: #1d1b33;
+  --muted: #57556e;
+  --accent: #5936c2;
+  --accent-dark: #4625a3;
+  --tint: #f0ebfa;
+  --line: #e4dfed;
+  --radius: 1rem;
+  --mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+button, select { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+h1, h2, h3, p, figure, ul, ol, dl, dd { margin: 0; }
+ul, ol { padding: 0; }
+h1, h2, h3 { line-height: 1.28; letter-spacing: -.035em; }
+p, dd { overflow-wrap: anywhere; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+[hidden] { display: none !important; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 3rem;
+  padding: .65rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: .6rem;
+  font-weight: 700;
+  font-size: .9375rem;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .17s, border-color .17s;
+}
+
+.button--primary { background: var(--accent); color: #fff; }
+.button--primary:hover { background: var(--accent-dark); }
+.button--secondary { background: var(--surface); color: var(--ink); border-color: #dcd5e9; }
+.button--secondary:hover { background: var(--tint); border-color: #c8b9e9; }
+
+.text-link {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #bba8ea;
+  text-underline-offset: .28em;
+}
+
+.text-link:hover { color: var(--accent-dark); text-decoration-color: currentColor; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}

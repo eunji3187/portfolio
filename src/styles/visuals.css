@@ -1,0 +1,131 @@
+.profile-visual {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #ded4f0;
+  border-radius: 1.15rem;
+  background: var(--surface);
+}
+
+.profile-art {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: 1.65;
+  background: #eee8fa;
+}
+
+.asset-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.profile-art .asset-image { object-position: center 35%; }
+
+.profile-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background-image: radial-gradient(#b8a6e3 1px, transparent 1px);
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.orbit { position: absolute; width: 54%; border: 1px solid #b39adb; border-radius: 50%; aspect-ratio: 1; }
+.orbit--outer { width: 64%; border-style: dashed; }
+.orbit--middle { width: 52%; }
+.orbit--inner { width: 43%; background: #e6dcf8b3; }
+.orbit-node { position: absolute; width: .57rem; aspect-ratio: 1; border: 1px solid #7958c3; border-radius: 50%; background: #faf7ff; }
+.orbit-node--one { top: 23%; left: 28%; }
+.orbit-node--two { bottom: 17%; right: 33%; background: #7958c3; }
+.orbit-node--three { top: 48%; right: 17%; }
+
+.profile-monogram {
+  position: relative;
+  display: grid;
+  place-content: center;
+  grid-auto-flow: column;
+  width: 34%;
+  max-width: 9.4rem;
+  aspect-ratio: 1;
+  border: 1px solid #6745b0;
+  border-radius: 22%;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: .45rem .55rem 0 #d4c3f1;
+  font: 700 clamp(2rem, 6vw, 4.7rem)/1 var(--mono);
+  letter-spacing: -.12em;
+  text-indent: -.06em;
+}
+
+.profile-monogram b { color: #dbcaff; }
+
+.profile-code {
+  position: absolute;
+  z-index: 1;
+  top: 17%;
+  right: 13%;
+  padding: .25rem .45rem;
+  border: 1px solid #ccbae9;
+  border-radius: .35rem;
+  background: #fbf9ff;
+  color: var(--accent);
+  font: 700 .875rem/1.35 var(--mono);
+}
+
+.profile-visual figcaption { display: flex; align-items: center; gap: .68rem; padding: .7rem 1rem; border-top: 1px solid #ded4f0; }
+.profile-caption-icon { display: grid; place-items: center; width: 2.2rem; aspect-ratio: 1; border-radius: .5rem; background: var(--tint); color: var(--accent); font-size: 1.27rem; font-weight: 750; line-height: 1; }
+.profile-visual figcaption strong, .profile-visual figcaption small { display: block; }
+.profile-visual figcaption strong { font-size: .975rem; line-height: 1.4; }
+.profile-visual figcaption small { color: var(--muted); font-size: .875rem; }
+
+.project-cover { position: relative; overflow: hidden; aspect-ratio: 2.04; background: var(--tint); }
+.cover-preview { display: grid; align-items: end; justify-items: center; width: 100%; height: 100%; overflow: hidden; background: #e9e0f7; container-type: inline-size; }
+.cover-preview--grades { background: #e7e2f5; }
+.cover-preview--terminal { background: #dcd6ec; }
+.cover-preview--default { background: #ece5f7; }
+
+.preview-window {
+  width: 77%;
+  height: 82%;
+  overflow: hidden;
+  border: 1px solid #cfc1e6;
+  border-bottom: 0;
+  border-radius: .55rem .55rem 0 0;
+  background: #faf8ff;
+  box-shadow: 0 .1rem .7rem #442f6314;
+}
+
+.preview-bar { display: flex; align-items: center; gap: .21rem; height: 12%; min-height: .86rem; padding-inline: .55rem; border-bottom: 1px solid #e5dcf0; background: #fff; }
+.preview-bar i { width: .25rem; aspect-ratio: 1; border-radius: 50%; background: #baa9d5; }
+.preview-bar i:first-child { background: #7954bc; }
+
+.preview-portfolio { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 8%; height: 82%; padding: 6% 10%; }
+.preview-portfolio-copy { display: grid; gap: .38rem; }
+.preview-portfolio-copy i { width: 87%; height: .2rem; border-radius: 1rem; background: #c9badf; }
+.preview-portfolio-copy i:first-child { width: 32%; background: #7857c2; }
+.preview-portfolio-copy i:nth-child(2) { width: 95%; height: .48rem; background: #40315d; }
+.preview-portfolio-copy i:last-child { width: 35%; height: .5rem; margin-top: .12rem; background: #784fc2; }
+.preview-portfolio-tile { display: grid; place-items: center; width: 100%; min-height: 85%; border: 1px solid #dcccec; border-radius: .35rem; background: #ede3f9; }
+.preview-portfolio-tile b { display: grid; place-items: center; width: 57%; aspect-ratio: 1; border-radius: .3rem; background: var(--accent); color: white; font: 700 clamp(.7rem, 5cqw, 2rem)/1 var(--mono); letter-spacing: -.07em; }
+
+.preview-grades { display: grid; align-content: center; gap: .35rem; height: 86%; padding: 5% 8%; }
+.preview-grades-form, .preview-grades-row { display: grid; grid-template-columns: 1fr .6fr .5fr; align-items: center; gap: 5%; }
+.preview-grades-form { margin-bottom: .15rem; }
+.preview-grades-form i { height: .8rem; border: 1px solid #e4dcec; border-radius: .2rem; background: #fff; }
+.preview-grades-form i:last-child { border-color: #8d6cc8; background: #8a62c7; }
+.preview-grades-row { padding: .22rem .35rem; border-radius: .23rem; background: #f0eaf7; }
+.preview-grades-row i { width: 68%; height: .19rem; border-radius: 1rem; background: #b3a2c7; }
+.preview-grades-row b { justify-self: end; padding: .08rem .18rem; border-radius: .2rem; background: #e1d4f6; color: #4d337e; font: 700 clamp(.4rem, 2.3cqw, .7rem)/1 var(--mono); }
+
+.cover-preview--terminal .preview-window { border-color: #3b3355; background: #282239; }
+.cover-preview--terminal .preview-bar { border-color: #48405b; background: #352d49; }
+.cover-preview--terminal .preview-bar i { background: #9681b7; }
+.preview-terminal { display: flex; flex-direction: column; justify-content: center; gap: .36em; height: 86%; padding-inline: 10%; color: #e2dcee; font-family: var(--mono); font-size: clamp(.55rem, 3.7cqw, 1.1rem); white-space: nowrap; }
+.preview-terminal strong, .preview-terminal b { color: #d9bfff; }
+.preview-default { display: grid; place-items: center; height: 86%; color: var(--accent); font: 700 1.6rem/1 var(--mono); }
+
+@media (max-width: 700px) {
+  .profile-art { aspect-ratio: 1.8; }
+  .profile-monogram { font-size: clamp(2rem, 11vw, 4.2rem); }
+}
